@@ -1,9 +1,9 @@
 <div align="center">
 
-<h1>Hi, I'm Radwa Adel <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32" alt="wave" /></h1>
+<h1>Hi, I'm Radwa Adel 👋</h1>
 
 <a href="https://github.com/radwaadel17">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Flutter+Developer;Computer+Science+Student;Competitive+Programmer;Graphic+Designer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Flutter+Developer;Computer+Science+Graduate;Competitive+Programmer;Graphic+Designer" alt="Typing SVG" />
 </a>
 
 <br />
@@ -16,10 +16,10 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 Computer Science student at the **Faculty of Computers and Information ([FCI - Suez University](http://suez.edu.eg/ar/?page_id=7325&lang=en))**
+- 🎓 B.Sc. in Computer and Information Sciences (**FCI – Suez Canal University**)
 - 📱 **Flutter Developer** focused on building scalable, responsive mobile apps using **Clean Architecture**, **BLoC / Cubit**, and **Dependency Injection**
-- 🧠 **Competitive Programmer** sharpening problem-solving skills on **Codeforces**, **LeetCode**, **AtCoder**, and **ICPC**
-- 🎨 **Graphic Designer** with a strong eye for visual hierarchy, UI polish, and clean design
+- 🧠 **Competitive Programmer** practicing problem-solving on **Codeforces**, **LeetCode**, **AtCoder**, and **ICPC**
+- 🎨 **Graphic Designer** with a strong eye for visual hierarchy, UI polish, and minimalist design
 - 📫 Reach me at **[radwaadel959@gmail.com](mailto:radwaadel959@gmail.com)**
 
 ---
@@ -55,7 +55,7 @@
 
 ---
 
-## 🏆 Competitive Programming & Profiles
+## 🏆 Competitive Programming
 
 <p align="center">
   <a href="https://codeforces.com/profile/rody_adel" target="_blank">
@@ -83,18 +83,4 @@
   <a href="mailto:radwaadel959@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="https://www.facebook.com/profile.php?id=100037716287185" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
 </p>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=radwaadel17&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=radwaadel17&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=radwaadel17&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
